@@ -567,6 +567,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3474-lexicographically-smallest-generated-string](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3746-minimum-string-length-after-balanced-removals/) | Medium |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -650,6 +651,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3643-flip-square-submatrix-vertically](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sarvnoor-kaur/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
